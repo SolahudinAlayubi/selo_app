@@ -1,0 +1,22 @@
+# Environment Variables (Sangat penting agar password database tidak ter-upload)
+.env
+.env.backup
+.env.local
+.env.*.local
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS Generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Log files
+*.log
+error_log

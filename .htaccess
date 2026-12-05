@@ -1,0 +1,8 @@
+# Lindungi file tersembunyi (dotfiles seperti .env, .git, dll) dari akses langsung via browser
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Matikan directory browsing jika folder dibuka tanpa index
+Options -Indexes

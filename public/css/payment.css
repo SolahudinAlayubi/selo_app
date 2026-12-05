@@ -1,0 +1,28 @@
+/* Halaman Pembayaran */
+body.payment-body {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f4f6f8;
+    overflow-x: hidden;
+}
+
+.payment-card {
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.payment-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05) !important;
+}
+
+.payment-card input[type="radio"]:checked + div + div .fw-bold {
+    color: #1d90ff;
+}
+
+.order-summary-pane {
+    background: #3fa2f6;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
